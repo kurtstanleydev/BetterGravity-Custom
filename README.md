@@ -18,7 +18,7 @@
 
 <br />
 
-<img src="docs/images/home.png" alt="BetterGravity Custom Workspace inside Google Antigravity" width="800" />
+<img src="docs/images/home.png" alt="BetterGravity Custom Workspace inside Google Antigravity" width="660" />
 
 </div>
 
