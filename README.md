@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="docs/images/logo.png" alt="BetterGravity Custom Edition" width="112" />
-
-<h1>BetterGravity &mdash; Custom Edition</h1>
-
-<p><em>Day-one Antigravity 2.16 runtime fixes, Apple-fluid spring motion, crystal-clear HiDPI snipping, and an online cross-platform bootstrapper — built on top of upstream BetterGravity.</em></p>
+<img src=".github/readme-banner.svg" alt="BetterGravity Custom Edition v3.0.1 — Enhanced Antigravity Runtime" width="100%" />
 
 <p>
   <a href="#why-this-custom-edition-exists">Why This Fork</a>
@@ -15,10 +11,6 @@
   &nbsp;&middot;&nbsp;
   <a href="#build--dev">Build &amp; Dev</a>
 </p>
-
-<br />
-
-<img src="docs/images/home.png" alt="BetterGravity Custom Workspace inside Google Antigravity" width="660" />
 
 </div>
 

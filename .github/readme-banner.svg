@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="BetterGravity Custom Edition v3.0.1 — Enhanced Antigravity Runtime">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0e12"/>
+      <stop offset="55%" stop-color="#141722"/>
+      <stop offset="100%" stop-color="#0c0e14"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="0.82" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="0.18" cy="0.75" r="0.48">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+      @keyframes springDash { 0% { stroke-dashoffset: 260; } 100% { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      .springLine { stroke-dasharray: 260; animation: springDash 2.6s ease-out infinite alternate; }
+      .dot { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="900" height="280" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="280" rx="16" fill="url(#amberGlow)"/>
+  <rect width="900" height="280" rx="16" fill="url(#blueGlow)"/>
+  <rect x="16" y="16" width="868" height="248" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+
+  <!-- Top Badges -->
+  <rect x="44" y="38" width="166" height="24" rx="12" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <circle cx="60" cy="50" r="3.5" fill="#fbbf24" class="dot"/>
+  <text x="72" y="54" fill="#fde68a" font-size="10.5" font-weight="700" class="mono">v3.0.1 · CUSTOM</text>
+
+  <rect x="220" y="38" width="174" height="24" rx="12" fill="#3b82f6" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.4"/>
+  <text x="234" y="54" fill="#bfdbfe" font-size="10.5" font-weight="600" class="mono">ANTIGRAVITY 2.16+</text>
+
+  <!-- Title -->
+  <text x="42" y="114" fill="#f8fafc" font-size="42" font-weight="800" letter-spacing="-1.2" class="sans">BetterGravity</text>
+  <text x="330" y="114" fill="#fbbf24" font-size="22" font-weight="600" class="sans">Custom Edition</text>
+  <text x="44" y="146" fill="#94a3b8" font-size="14" class="sans">Hardened loopback runtime, cross-platform online bootstrapper,</text>
+  <text x="44" y="166" fill="#94a3b8" font-size="14" class="sans">Apple fluid spring physics &amp; crystal-clear HiDPI snipping.</text>
+
+  <!-- Bottom Patch Pills -->
+  <g transform="translate(44, 196)" font-size="10" class="mono">
+    <rect width="124" height="28" rx="7" fill="#181c28" stroke="#2c3347"/>
+    <text x="14" y="18" fill="#cbd5e1">WPF · SWIFT · GTK4</text>
+    <rect x="134" width="126" height="28" rx="7" fill="#181c28" stroke="#2c3347"/>
+    <text x="148" y="18" fill="#cbd5e1">CUPERTINO DARK</text>
+    <rect x="270" width="124" height="28" rx="7" fill="#181c28" stroke="#2c3347"/>
+    <text x="284" y="18" fill="#cbd5e1">ZERO SCROLL JITTER</text>
+    <rect x="404" width="114" height="28" rx="7" fill="#181c28" stroke="#2c3347"/>
+    <text x="418" y="18" fill="#6ee7b7">SHA-256 SYNC</text>
+  </g>
+
+  <!-- Right Frosted Spring-Dynamics & Sync Card -->
+  <g transform="translate(596, 40)">
+    <rect width="264" height="200" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="18" y="28" fill="#94a3b8" font-size="9.5" letter-spacing="1.4" class="mono">SPRING DYNAMICS · EFFORT</text>
+
+    <!-- Animated Apple Spring Curve -->
+    <rect x="18" y="40" width="228" height="72" rx="8" fill="#090b10" stroke="#242a38"/>
+    <path d="M 28 96 C 58 96 68 50 94 56 C 118 62 126 78 152 72 C 176 67 196 72 234 72"
+      fill="none" stroke="#60a5fa" stroke-width="2.4" stroke-linecap="round" class="springLine"/>
+    <circle cx="234" cy="72" r="4" fill="#fbbf24"/>
+
+    <!-- Bootstrapper Status Pill -->
+    <rect x="18" y="126" width="228" height="54" rx="8" fill="#0d111a" stroke="#263044"/>
+    <text x="32" y="147" fill="#64748b" font-size="9" class="mono">BOOTSTRAPPER ENGINE</text>
+    <circle cx="36" cy="164" r="3.5" fill="#4ade80" class="dot"/>
+    <text x="48" y="168" fill="#86efac" font-size="10.5" font-weight="700" class="mono">LATEST · REPAIR.CJS READY</text>
+  </g>
+</svg>
