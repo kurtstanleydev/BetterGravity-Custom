@@ -1,233 +1,123 @@
 <div align="center">
 
-<img src="docs/images/logo.png" alt="BetterGravity Logo" width="130">
+<img src="docs/images/logo.png" alt="BetterGravity Custom Edition Logo" width="120" />
 
-# BetterGravity
+<h1>BetterGravity — Custom Edition</h1>
 
-**The open community modification platform for [Google Antigravity](https://antigravity.google).**
+<p><strong>Enhanced desktop runtime, Apple-fluid workspace UX, and Antigravity 2.16+ compatibility build.</strong></p>
 
-Drop in a `.css` file and the interface restyles instantly. Write a plugin in plain JavaScript with no build step. Experience a revamped UI, animated desktop companions, in-app browser with autonomous computer use, personal Gemini API keys, and Discord Rich Presence.
+<p>
+  <a href="#whats-enhanced-in-this-custom-edition">Custom Enhancements</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#included-plugins--themes">Plugins &amp; Themes</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#how-it-works">How It Works</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#development--building">Build &amp; Dev</a>
+</p>
 
-[![Checks](https://github.com/YashjitPal/BetterGravity/actions/workflows/ci.yml/badge.svg)](https://github.com/YashjitPal/BetterGravity/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Antigravity 2.x](https://img.shields.io/badge/Antigravity-2.x-FFC799)](https://antigravity.google)
-[![Platform: Windows | macOS | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D4)](docs/installation.md)
+<br />
 
-[Install](docs/installation.md) · [Make a theme](docs/themes.md) ·
-[Make a plugin](docs/plugins.md) · [How it works](docs/architecture.md) ·
-[Community catalog](community/catalog.json)
-
-<br><br>
-
-<img src="docs/images/home.png" alt="The BetterGravity interface inside Google Antigravity" width="800">
-
-</div>
-
----
-
-> [!IMPORTANT]
-> **Compatibility Notice**: BetterGravity is designed specifically for the standalone **Google Antigravity 2.0 desktop application** (`Antigravity.exe` / `Antigravity.app`). It does **not** currently support the separate VS Code-based **Antigravity IDE** (`Antigravity IDE.exe`). Dedicated Antigravity IDE support is planned for a future release.
-
-## What BetterGravity unlocks
-
-BetterGravity is both an extensible modification platform and a curated suite of power-user capabilities built directly into Antigravity.
-
-### 🎨 Revamped Gemini Workspace
-Restyled with the clean Willow design system, dedicated sidebar navigation (Chat, Work, Skills, Scheduled Tasks, and Pets), refined typography, and distraction-free conversation layouts.
-
-### 🐾 Interactive Desktop Companions
-Choose from 17+ desktop companions, generate custom animated pixel pets with Gemini, or watch them cheer, idle, and code alongside your agent in real time.
-
-<div align="center">
-  <img src="docs/images/pets-manager.png" alt="Antigravity Pets Manager" width="760">
-  <br><br>
-  <img src="docs/images/pets.gif" alt="Animated Desktop Companion Pet" width="380">
-</div>
-
-### 🌐 In-App Browser & Autonomous Computer Use
-Test web applications, inspect live DOM trees, and let your agent browse the web or drive mouse and keyboard interactions autonomously without leaving Antigravity.
-
-<div align="center">
-  <img src="docs/images/browser-showcase.gif" alt="In-Built Browser and Computer Use" width="760">
-</div>
-
-### 🔑 Bring Your Own Gemini Key & 🎮 Discord Rich Presence
-
-<div align="center">
-
-| Bring Your Own Gemini Key (BYOK) | Discord Rich Presence |
-| :---: | :---: |
-| <img src="docs/images/byok-settings.png" alt="Custom Gemini API Key Settings" width="360"> | <img src="docs/images/discord-rpc.jpg" alt="Discord Rich Presence Profile" width="360"> |
-| Bypass quota limits with your own Gemini API key, connect custom base URLs, and stream raw model reasoning & thinking tokens. See [Gemini key guide](docs/gemini-key.md). | Flex your agent's active tasks and elapsed time dynamically on Discord with zero project or code data leaked. See [Discord Rich Presence](docs/presence.md). |
+<img src="docs/images/home.png" alt="BetterGravity Custom Workspace inside Google Antigravity" width="800" />
 
 </div>
 
 ---
 
-## Platform features
+> **Upstream Credit:** Built on top of the open-source [YashjitPal/BetterGravity](https://github.com/YashjitPal/BetterGravity) modification platform for the standalone **Google Antigravity 2.x** desktop application (`Antigravity.exe` / `Antigravity.app`). This custom edition (`v3.0.1`) ships day-one Antigravity `2.15–2.16` runtime fixes, cross-platform online bootstrapping, and deep tactile UI refinements.
 
-|  | |
-| --- | --- |
-| **Themes** | A `.css` file, a folder of them with fonts and images, or a link to one hosted elsewhere. Save and Antigravity restyles immediately — no build step, no reload. Around twenty design tokens recolour the entire app. See [theme guide](docs/themes.md). |
-| **Plugins** | A folder with a manifest and a script. Persistent storage, declarative settings, scoped styles, and DOM helpers built for a UI that constantly re-renders. See [plugin guide](docs/plugins.md). |
-| **Interface hooks** | Add toasts, entries in Antigravity's menus, toolbar buttons, dialogs, and a settings screen of your own — built from the app's own components. See [adding to Antigravity's interface](docs/interface.md). |
-| **Deeper hooks** | Patch Antigravity's own functions, read its React tree, intercept its language-server traffic by RPC method name, and rewrite its bundle before it runs. See [reaching into Antigravity](docs/advanced.md). |
-| **Native settings** | BetterGravity gets its own heading in Antigravity's settings sidebar — Settings, Plugins, and Themes — built from Antigravity's own components, so it follows your theme automatically. |
-| **Community catalogue** | Browse, install, and update themes and plugins right inside the app; every file is checked against the SHA-256 hash recorded when reviewed. See [community content](docs/marketplace.md). |
-| **Survives updates** | Antigravity replaces its own program files when it updates, which removes BetterGravity. A detached guardian puts it back the next time you close the app. |
-| **Fully reversible** | The original bundle is kept beside the patched one. Uninstall restores it byte for byte and keeps your content. |
+## What's Enhanced in This Custom Edition
 
-## Install
+| Area | Custom Improvements (`v3.0.0` – `v3.0.1`) |
+| :--- | :--- |
+| **Antigravity 2.16.0 Lifecycle** | Hardened main-window tracking against transient setup wizards (`ideInstall/wizard`), WSL provisioning splashes (`provisionSplash`), and `data:text/html` loading overlays that previously caused blank-window crashes |
+| **Loopback Origin Normalization** | Unified CSP relaxation and source interceptor matching across `127.0.0.1`, `localhost`, and `[::1]`, plus reliable `needs-repatch` detection and bundled `repair.cjs` auto-update recovery |
+| **Online Bootstrapper Engine** | Native installers on **Windows (WPF)**, **macOS (SwiftUI)**, **Linux (GTK4)**, and **Electron** pull the latest patcher manifests from GitHub with SHA-256 verification, atomic local caching, offline fallback, and a live `SYNCING / LATEST / OFFLINE` status pill |
+| **Apple-Fluid Workspace UX** | Tactile spring dynamics on the thinking-effort slider, frosted glass hover states, hover-intent tooltip delays, removal of `content-visibility` scroll jitter, and elimination of noisy tab hover tooltips |
+| **HiDPI Screen Snipping** | Crystal-clear HiDPI capture with snipper blur removed, deduplicated collapse toggles, and cleaner compact conversation spacing |
+| **Bubble & Attachment Layout** | Fixed double-card nesting, chevron overlap on short messages, and full-width stretching across `gemini-app` and `cupertino-dark` themes |
+| **Safer YOLO Automation** | Prevents the `yolo` plugin from auto-skipping interactive multiple-choice user prompts |
 
-Windows, macOS & Linux, Antigravity 2.x.
+## Included Plugins & Themes
 
-Download the installer from [releases](https://github.com/YashjitPal/BetterGravity/releases), run it, and press **Install**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Revamped Gemini Workspace &amp; Themes</h3>
+      <p>Willow-inspired sidebar navigation (Chat, Work, Skills, Scheduled Tasks, Pets) plus custom CSS themes including <code>cupertino-dark.css</code>, <code>catppuccin-turbo.css</code>, and <code>midnight.css</code>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>In-App Browser &amp; Computer Use</h3>
+      <p>Embedded browser tooling and autonomous Windows desktop action runners with approval gates and live cursor overlays.</p>
+      <img src="docs/images/browser-showcase.gif" alt="In-App Browser and Computer Use" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Desktop Companion Pets</h3>
+      <p>Animated sprite companions and a hatch-pet skill pipeline with sprite-atlas validation and preview rendering.</p>
+      <img src="docs/images/pets.gif" alt="Animated Companion Pet" width="260" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Power-User Plugins</h3>
+      <ul>
+        <li><strong>gemini-api-key (BYOK)</strong> — Use personal Gemini API keys and stream raw thinking tokens</li>
+        <li><strong>gemini-live</strong> — Watercolor shader orb and voice session cues</li>
+        <li><strong>discord-rich-presence</strong> — Live session status with zero code leakage</li>
+        <li><strong>compact</strong> &amp; <strong>fork-chat</strong> — Context compaction and conversation branching</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-### Enabling features & plugins
+## How It Works
 
-Once installed, BetterGravity adds its own dedicated menu inside Antigravity:
+Google Antigravity serves its entire desktop UI over a local loopback HTTP server started by a thin `app.asar` launcher. BetterGravity backs up the original `app.asar` to `_app.asar`, injects a fault-tolerant bootstrapper that loads the runtime + enabled themes/plugins, and immediately falls back to stock Antigravity if anything throws. Uninstalling restores `_app.asar` byte for byte.
 
-1. Open Antigravity and click **Settings** (gear icon in the bottom-left corner).
-2. In the settings sidebar, scroll down to the **BetterGravity** section.
-3. Click **Plugins** to toggle on your preferred capabilities:
-   - **Gemini App** — Willow UI workspace redesign with dedicated tabs (Chat, Work, Skills, Scheduled Tasks).
-   - **Pets** — Desktop companions & interactive manager.
-   - **In-App Browser** & **Computer Use** — Autonomous web browsing and UI automation.
-   - **Bring Your Own Gemini Key** — Bypass quotas with custom API keys and thinking token pass-through.
-   - **Discord Rich Presence** — Live agent status in Discord.
-4. Click **Themes** to switch styles or drag-and-drop custom `.css` stylesheets.
-
-> 🛡️ **Safety & Reversibility:**
-> - Backups are created automatically before any patch is applied.
-> - Uninstalling restores your original Antigravity installation byte for byte.
-> - Never touches your local repositories, workspace code, or credentials.
-
-Full instructions and troubleshooting are in the [installation guide](docs/installation.md).
-
-## A theme in ten seconds
-
-```css
-/**
- * @name Neon
- * @author you
- */
-
-:root {
-  --primary: #22d3ee !important;
-  --background: #16091f !important;
-}
-
-[data-testid="agent-input-box"] {
-  border: 2px solid #7c5cff !important;
-  border-radius: 18px !important;
-}
-```
-
-Drop it on the BetterGravity settings page, or put it in the themes folder.
-Switch it on.
-
-> `!important` matters: Antigravity applies its theme as inline custom
-> properties, so ordinary rules lose. The [theme guide](docs/themes.md) explains
-> what else is reachable, including how to replace the app's own animations.
-
-## A plugin in twenty
-
-```js
-plugin.log.info("started");
-
-const settings = plugin.settings.define({
-  greeting: { type: "string", label: "Greeting", default: "Hello" }
-});
-
-plugin.dom.observe('[data-testid="conversation-row-sidebar"]', (row) => {
-  row.title = settings.greeting;
-});
-```
-
-With a `plugin.json` beside it, that is a complete plugin. Turn on developer
-mode, switch it on, and editing the file reloads it live.
-
-Plain JavaScript gets full type checking and editor completion by copying one
-[`globals.d.ts`](examples/plugins/session-timer/globals.d.ts) — no TypeScript
-required. See [making a plugin](docs/plugins.md).
-
-## How it works
-
-Antigravity is not a normal Electron app, and that shapes everything here. Its
-`app.asar` is a small launcher: it starts a native language server and points a
-window at `https://127.0.0.1:<port>`, so **the entire interface is a web app
-served over loopback**. There are no UI files on disk to patch.
-
-So BetterGravity injects at runtime instead. The installer swaps `app.asar` for
-a small bootstrap and keeps the original as `_app.asar`. The bootstrap restores
-Antigravity's identity, starts the BetterGravity runtime, and hands control to
-the original entry point. If anything in the runtime fails, it is caught and
-Antigravity starts exactly as it would without BetterGravity.
-
-**Nothing you install can stop your editor from opening.**
-
-[Architecture](docs/architecture.md) goes into detail.
-
-## Safety
-
-The installer is privileged code that modifies an application on your machine.
-It keeps timestamped backups, verifies every step, refuses host versions it has
-not been tested against, and never deletes your content.
-
-Plugins are the opposite: untrusted code running in the same page as your source
-and credentials. **Plugin loading is off until you turn on developer mode**, and
-the settings page says exactly why. Themes are plain CSS and carry no such risk,
-so they load freely.
-
-Found a vulnerability? See the [security policy](SECURITY.md).
-
-## Repository
+## Monorepo Layout
 
 ```text
-apps/installer          The Windows installer: Electron shell and its UI
-packages/patcher        Patching, verification, uninstall, update guardian
-packages/runtime        The layer that runs inside Antigravity
-packages/plugin-api     The public contract plugins are written against
-packages/theme-api      Theme metadata format
-packages/marketplace    Submission rules and the catalog shape
-packages/shared         Version constants and shared types
-community/              Submitted themes and plugins, and the catalog
-examples/               A reference plugin, type-checked in CI
-docs/                   Everything above, in detail
+apps/
+├── installer/           # Cross-platform Electron installer UI (Vite + TS)
+├── installer-windows/   # Native .NET 9 WPF Windows bootstrapper
+├── installer-macos/     # Native SwiftUI macOS bootstrapper
+└── installer-linux/     # Native Python/GTK4 Linux bootstrapper
+packages/                # Core patcher, runtime, plugin-api, theme-api, marketplace, shared
+community/               # Curated themes, plugins (gemini-app, computer-use, pets, etc.) & catalog
+examples/                # Type-checked reference plugins (session-timer, ui-showcase)
+docs/                    # Architecture, installation, theme & plugin authoring guides
 ```
 
-## Development
+## Development & Building
 
-Node.js 22+ and pnpm 10+.
+Requires **Node.js 22+** and **pnpm 10+**.
 
 ```bash
+git clone https://github.com/kurtstanleydev/BetterGravity-Custom.git
+cd BetterGravity-Custom
 pnpm install
-pnpm check     # verify structure, typecheck, build, and test
-pnpm dev       # the installer UI in a browser, against a safe preview patcher
+
+pnpm dev                  # Preview installer UI safely without touching Antigravity
+pnpm test                 # Run Vitest suite across workspace packages
+pnpm typecheck            # Type-check all workspace packages
+pnpm build                # Build runtime, patcher, and installer bundles
 ```
 
-`pnpm dev` never touches Antigravity. To work against a real installation, and
-for the DevTools-protocol harness used to develop the injected UI, see
-[contributing](CONTRIBUTING.md).
+### Platform Installer Builds
 
-## Sharing what you make
+```bash
+pnpm build:installer:win          # Portable Electron Windows installer
+pnpm build:installer:native:win   # Native WPF Windows installer
+pnpm build:installer:native:mac   # Native SwiftUI macOS installer
+pnpm build:installer:native:linux # Native GTK4 Linux installer
+```
 
-Themes and plugins are submitted to [`community/`](community) as pull requests,
-reviewed, and indexed into a [catalog](community/catalog.json). Keeping them in
-the repository means every listing has a readable diff and a review attached —
-which matters, because a plugin is arbitrary code running beside your source and
-your credentials.
+### Patch Against a Local Antigravity Installation
 
-`pnpm community:check` runs the same validation CI does. The rules are in the
-[community README](community/README.md).
+```bash
+pnpm patch
+```
 
-## Status
+## License
 
-Windows, macOS & Linux, Antigravity 2.x. In-app community catalogue browsing and 1-click installation are live. Submissions for new community themes and plugins are open via pull request. Binaries are currently unsigned (Windows SmartScreen and macOS Gatekeeper notices apply on first run). See the [roadmap](docs/roadmap.md).
-
-## Licence
-
-[MIT](LICENSE).
-
-BetterGravity is an unofficial community project. It is not affiliated with,
-endorsed by, or sponsored by Google, and it distributes none of Google's files.
+Released under the [MIT License](LICENSE). BetterGravity is an independent community project and is not affiliated with or endorsed by Google.
