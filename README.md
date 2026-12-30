@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="docs/images/logo.png" alt="BetterGravity Custom Edition Logo" width="120" />
+<img src="docs/images/logo.png" alt="BetterGravity Custom Edition" width="112" />
 
-<h1>BetterGravity — Custom Edition</h1>
+<h1>BetterGravity &mdash; Custom Edition</h1>
 
-<p><strong>Enhanced desktop runtime, Apple-fluid workspace UX, and Antigravity 2.16+ compatibility build.</strong></p>
+<p><em>Day-one Antigravity 2.16 runtime fixes, Apple-fluid spring motion, crystal-clear HiDPI snipping, and an online cross-platform bootstrapper — built on top of upstream BetterGravity.</em></p>
 
 <p>
-  <a href="#whats-enhanced-in-this-custom-edition">Custom Enhancements</a>
+  <a href="#why-this-custom-edition-exists">Why This Fork</a>
   &nbsp;&middot;&nbsp;
   <a href="#included-plugins--themes">Plugins &amp; Themes</a>
   &nbsp;&middot;&nbsp;
-  <a href="#how-it-works">How It Works</a>
+  <a href="#under-the-hood">How It Patches</a>
   &nbsp;&middot;&nbsp;
-  <a href="#development--building">Build &amp; Dev</a>
+  <a href="#build--dev">Build &amp; Dev</a>
 </p>
 
 <br />
@@ -24,71 +24,50 @@
 
 ---
 
-> **Upstream Credit:** Built on top of the open-source [YashjitPal/BetterGravity](https://github.com/YashjitPal/BetterGravity) modification platform for the standalone **Google Antigravity 2.x** desktop application (`Antigravity.exe` / `Antigravity.app`). This custom edition (`v3.0.1`) ships day-one Antigravity `2.15–2.16` runtime fixes, cross-platform online bootstrapping, and deep tactile UI refinements.
+> Built on top of the open-source [YashjitPal/BetterGravity](https://github.com/YashjitPal/BetterGravity) modification platform for the standalone **Google Antigravity 2.x** desktop app (`Antigravity.exe` / `Antigravity.app`).
 
-## What's Enhanced in This Custom Edition
+## Why This Custom Edition Exists
 
-| Area | Custom Improvements (`v3.0.0` – `v3.0.1`) |
+When Antigravity `2.15` and `2.16` shipped, loopback frame separation and transient setup windows broke stock patches with blank startup screens, nested attachment bubbles, blurry snips, and scroll jitter. This **`v3.0.1`** edition fixes those issues at the runtime and CSS layers while adding tactile polish:
+
+| Pain Point Solved | What Changed in Custom Edition |
 | :--- | :--- |
-| **Antigravity 2.16.0 Lifecycle** | Hardened main-window tracking against transient setup wizards (`ideInstall/wizard`), WSL provisioning splashes (`provisionSplash`), and `data:text/html` loading overlays that previously caused blank-window crashes |
-| **Loopback Origin Normalization** | Unified CSP relaxation and source interceptor matching across `127.0.0.1`, `localhost`, and `[::1]`, plus reliable `needs-repatch` detection and bundled `repair.cjs` auto-update recovery |
-| **Online Bootstrapper Engine** | Native installers on **Windows (WPF)**, **macOS (SwiftUI)**, **Linux (GTK4)**, and **Electron** pull the latest patcher manifests from GitHub with SHA-256 verification, atomic local caching, offline fallback, and a live `SYNCING / LATEST / OFFLINE` status pill |
-| **Apple-Fluid Workspace UX** | Tactile spring dynamics on the thinking-effort slider, frosted glass hover states, hover-intent tooltip delays, removal of `content-visibility` scroll jitter, and elimination of noisy tab hover tooltips |
-| **HiDPI Screen Snipping** | Crystal-clear HiDPI capture with snipper blur removed, deduplicated collapse toggles, and cleaner compact conversation spacing |
-| **Bubble & Attachment Layout** | Fixed double-card nesting, chevron overlap on short messages, and full-width stretching across `gemini-app` and `cupertino-dark` themes |
-| **Safer YOLO Automation** | Prevents the `yolo` plugin from auto-skipping interactive multiple-choice user prompts |
+| **Antigravity 2.15–2.16 Blank Startup** | Ignores `data:text/html` loading overlays, isolates transient `ideInstall/wizard` and WSL `provisionSplash` windows, and normalizes `127.0.0.1` / `localhost` / `[::1]` loopback origins |
+| **Broken Patch After Auto-Updates** | Reliable `needs-repatch` state inspection + bundled `repair.cjs` auto-update recovery guardian |
+| **Stale Offline Installers** | Native **Windows (WPF)**, **macOS (SwiftUI)**, **Linux (GTK4)**, and **Electron** installers dynamically fetch the latest runtime from GitHub with SHA-256 verification, local caching, offline fallback, and a live `SYNCING / LATEST / OFFLINE` pill |
+| **Stiff Controls & Scroll Jitter** | Apple-style spring physics & tactile haptics on the thinking-effort slider, hover-intent tooltip delays, removal of `content-visibility` scroll stutter, and zero redundant Chat/Work tab tooltips |
+| **Broken Bubbles & Blurry Snips** | Crystal-clear HiDPI screen snipping without blur artifacts, fixed double-nested attachment cards & chevron overlap across `gemini-app` and `cupertino-dark` |
+| **Over-Eager YOLO Plugin** | Prevents `yolo` from auto-skipping interactive multiple-choice user questions |
 
 ## Included Plugins & Themes
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Revamped Gemini Workspace &amp; Themes</h3>
-      <p>Willow-inspired sidebar navigation (Chat, Work, Skills, Scheduled Tasks, Pets) plus custom CSS themes including <code>cupertino-dark.css</code>, <code>catppuccin-turbo.css</code>, and <code>midnight.css</code>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>In-App Browser &amp; Computer Use</h3>
-      <p>Embedded browser tooling and autonomous Windows desktop action runners with approval gates and live cursor overlays.</p>
-      <img src="docs/images/browser-showcase.gif" alt="In-App Browser and Computer Use" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Desktop Companion Pets</h3>
-      <p>Animated sprite companions and a hatch-pet skill pipeline with sprite-atlas validation and preview rendering.</p>
-      <img src="docs/images/pets.gif" alt="Animated Companion Pet" width="260" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>Power-User Plugins</h3>
+      <h3>Workspace Redesign &amp; Custom Themes</h3>
+      <p>Willow-inspired sidebar navigation (Chat, Work, Skills, Scheduled Tasks, Pets) plus hand-tuned CSS themes: <code>cupertino-dark.css</code>, <code>catppuccin-turbo.css</code>, and <code>midnight.css</code>.</p>
       <ul>
-        <li><strong>gemini-api-key (BYOK)</strong> — Use personal Gemini API keys and stream raw thinking tokens</li>
-        <li><strong>gemini-live</strong> — Watercolor shader orb and voice session cues</li>
-        <li><strong>discord-rich-presence</strong> — Live session status with zero code leakage</li>
-        <li><strong>compact</strong> &amp; <strong>fork-chat</strong> — Context compaction and conversation branching</li>
+        <li><strong>gemini-api-key (BYOK)</strong> — Personal Gemini keys + raw thinking tokens</li>
+        <li><strong>gemini-live</strong> — Watercolor shader orb &amp; audio cues</li>
+        <li><strong>discord-rich-presence</strong> — Live status with zero code leakage</li>
+        <li><strong>compact</strong> &amp; <strong>fork-chat</strong> — Context compaction &amp; chat branching</li>
       </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>In-App Browser, Computer Use &amp; Pets</h3>
+      <p>Embedded browser tools, autonomous Windows UI actions with approval gates, and animated desktop companion pets.</p>
+      <img src="docs/images/browser-showcase.gif" alt="In-App Browser and Computer Use" width="100%" />
+      <br /><br />
+      <img src="docs/images/pets.gif" alt="Animated Companion Pet" width="220" />
     </td>
   </tr>
 </table>
 
-## How It Works
+## Under the Hood
 
-Google Antigravity serves its entire desktop UI over a local loopback HTTP server started by a thin `app.asar` launcher. BetterGravity backs up the original `app.asar` to `_app.asar`, injects a fault-tolerant bootstrapper that loads the runtime + enabled themes/plugins, and immediately falls back to stock Antigravity if anything throws. Uninstalling restores `_app.asar` byte for byte.
+Antigravity serves its entire desktop UI over a local loopback HTTP server spawned by a thin `app.asar` launcher. BetterGravity preserves the stock bundle as `_app.asar`, injects a fault-tolerant runtime bootstrapper that loads enabled themes and plugins, and falls back to stock Antigravity if anything throws. Uninstalling restores `_app.asar` byte for byte.
 
-## Monorepo Layout
-
-```text
-apps/
-├── installer/           # Cross-platform Electron installer UI (Vite + TS)
-├── installer-windows/   # Native .NET 9 WPF Windows bootstrapper
-├── installer-macos/     # Native SwiftUI macOS bootstrapper
-└── installer-linux/     # Native Python/GTK4 Linux bootstrapper
-packages/                # Core patcher, runtime, plugin-api, theme-api, marketplace, shared
-community/               # Curated themes, plugins (gemini-app, computer-use, pets, etc.) & catalog
-examples/                # Type-checked reference plugins (session-timer, ui-showcase)
-docs/                    # Architecture, installation, theme & plugin authoring guides
-```
-
-## Development & Building
+## Build & Dev
 
 Requires **Node.js 22+** and **pnpm 10+**.
 
@@ -97,27 +76,30 @@ git clone https://github.com/kurtstanleydev/BetterGravity-Custom.git
 cd BetterGravity-Custom
 pnpm install
 
-pnpm dev                  # Preview installer UI safely without touching Antigravity
-pnpm test                 # Run Vitest suite across workspace packages
+pnpm dev                  # Safe preview of the installer UI (never touches Antigravity)
 pnpm typecheck            # Type-check all workspace packages
-pnpm build                # Build runtime, patcher, and installer bundles
+pnpm test                 # Run Vitest suite
+pnpm build                # Build runtime, patcher & installer bundles
+pnpm patch                # Patch a local Antigravity installation
 ```
 
-### Platform Installer Builds
+<details>
+<summary><strong>Native Installer Build Targets &amp; Monorepo Map</strong></summary>
 
 ```bash
 pnpm build:installer:win          # Portable Electron Windows installer
-pnpm build:installer:native:win   # Native WPF Windows installer
-pnpm build:installer:native:mac   # Native SwiftUI macOS installer
-pnpm build:installer:native:linux # Native GTK4 Linux installer
+pnpm build:installer:native:win   # Native .NET 9 WPF Windows bootstrapper
+pnpm build:installer:native:mac   # Native SwiftUI macOS bootstrapper
+pnpm build:installer:native:linux # Native GTK4 Linux bootstrapper
 ```
 
-### Patch Against a Local Antigravity Installation
-
-```bash
-pnpm patch
+```text
+apps/        installer (Electron) · installer-windows (WPF) · installer-macos (SwiftUI) · installer-linux (GTK4)
+packages/    patcher · runtime · plugin-api · theme-api · marketplace · shared
+community/   themes & plugins (gemini-app, computer-use, in-built-browser, pets, gemini-live, yolo, etc.)
+docs/        architecture, installation, theme & plugin guides
 ```
 
-## License
+</details>
 
-Released under the [MIT License](LICENSE). BetterGravity is an independent community project and is not affiliated with or endorsed by Google.
+MIT License. Independent community project — not affiliated with or endorsed by Google.
